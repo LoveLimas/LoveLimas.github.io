@@ -3220,6 +3220,15 @@ input, select, textarea {
 
 	}
 
+/* ===== Mobile background fix ===== */
+@media screen and (max-width: 768px) {
 
+  #header {
+    background-size: cover;     /* fit nicely */
+    background-position: center top;
+    background-attachment: scroll;
+  }
+
+}
 
 
