@@ -67,6 +67,19 @@ body {
   flex-direction: column;
 }
 
+/* ===== Mobile header fix ===== */
+@media screen and (max-width: 980px) {
+  #header {
+    background-size: cover !important;
+    background-position: center top !important;
+    background-attachment: scroll !important;
+  }
+}
 
+@media screen and (max-width: 768px) {
+  #header {
+    height: 50vh !important;
+  }
+}
 
 
