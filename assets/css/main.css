@@ -3220,15 +3220,13 @@ input, select, textarea {
 
 	}
 
-/* ===== Mobile background fix ===== */
-@media screen and (max-width: 768px) {
-
+/* ===== Override HTML5UP mobile header background ===== */
+@media screen and (max-width: 980px) {
   #header {
-    background-size: cover;     /* fit nicely */
-    background-position: center top;
-    background-attachment: scroll;
+    background-size: cover !important;
+    background-position: center top !important;
+    background-attachment: scroll !important;
   }
-
 }
 
 
